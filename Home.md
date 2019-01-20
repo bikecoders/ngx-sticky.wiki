@@ -1,4 +1,4 @@
-# Developer tips
+# Development tips
 
 To have a nice development environment, to use a local build of the directive instead of the package hosted on NPM, you should put these lines on your file `/tsconfig.json`
 
